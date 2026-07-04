@@ -1,0 +1,53 @@
+# LLMOps Platform Configuration
+app:
+  name: "ai-genai-llmops-platform"
+  version: "1.0.0"
+
+# AI Gateway Configuration
+gateway:
+  default_provider: "anthropic"
+  default_model: "claude-sonnet-4-20250514"
+  fallback_provider: "openai"
+  fallback_model: "gpt-4o"
+  rate_limit_rpm: 60
+  rate_limit_tpm: 100000
+  timeout_seconds: 60
+
+# Prompt Registry Configuration
+prompts:
+  storage_backend: "file"
+  prompts_dir: "data/prompts"
+  default_environment: "dev"
+
+# Evaluation Configuration
+evaluation:
+  judge_model: "claude-sonnet-4-20250514"
+  judge_temperature: 0.1
+  dimensions:
+    - "correctness"
+    - "safety"
+    - "groundedness"
+    - "relevance"
+
+# Token Auditing Configuration
+auditing:
+  enabled: true
+  budget_alert_threshold: 0.8
+  cost_per_input_token:
+    anthropic: 0.000003
+    openai: 0.000005
+  cost_per_output_token:
+    anthropic: 0.000015
+    openai: 0.000015
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/app.log"

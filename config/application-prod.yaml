@@ -1,0 +1,35 @@
+# Production Configuration
+app:
+  name: "ai-genai-llmops-platform"
+  version: "1.0.0"
+
+gateway:
+  default_provider: "anthropic"
+  default_model: "claude-sonnet-4-20250514"
+  fallback_provider: "openai"
+  fallback_model: "gpt-4o"
+  rate_limit_rpm: 120
+  rate_limit_tpm: 500000
+  timeout_seconds: 60
+
+prompts:
+  storage_backend: "file"
+  default_environment: "prod"
+
+evaluation:
+  judge_model: "claude-sonnet-4-20250514"
+  judge_temperature: 0.1
+
+auditing:
+  enabled: true
+  budget_alert_threshold: 0.8
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/app-prod.log"

@@ -1,0 +1,32 @@
+# Development Configuration
+app:
+  name: "ai-genai-llmops-platform"
+  version: "1.0.0"
+
+gateway:
+  default_provider: "anthropic"
+  default_model: "claude-sonnet-4-20250514"
+  rate_limit_rpm: 30
+  timeout_seconds: 30
+
+prompts:
+  storage_backend: "file"
+  default_environment: "dev"
+
+evaluation:
+  judge_model: "claude-sonnet-4-20250514"
+  judge_temperature: 0.1
+
+auditing:
+  enabled: true
+  budget_alert_threshold: 0.9
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+  reload: true
+
+logging:
+  level: "DEBUG"
+  format: "text"
+  file: "logs/app-dev.log"
