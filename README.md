@@ -2,6 +2,19 @@
 
 Production-grade LLMOps lifecycle management platform with AI Gateway, Prompt Registry, LLM-as-Judge evaluation, and token auditing.
 
+## Key Learning Objectives
+
+- Designing a multi-provider AI Gateway with automatic failover and provider abstraction for resilient LLM serving
+- Implementing rate limiting and request throttling strategies to protect production LLM endpoints from abuse
+- Building a version-controlled Prompt Registry with diff tracking and environment-based promotion workflows (dev, staging, prod)
+- Applying LLM-as-Judge evaluation patterns to automatically score model outputs on correctness, safety, groundedness, and relevance
+- Constructing token usage auditing pipelines with per-tenant cost attribution and budget alerting for financial governance
+- Architecting CI/CD workflows for ML systems including automated quality gates before prompt or model deployment
+- Designing infrastructure-as-code patterns for containerized LLMOps services using Docker and docker-compose
+- Implementing structured logging and observability for distributed AI systems to enable debugging and performance monitoring
+- Managing configuration across multiple environments using Pydantic Settings, YAML configs, and environment variables
+- Applying software engineering best practices (testing, type safety, modular architecture) to production ML/AI platforms
+
 ## Table of Contents
 
 1. [Overview](#overview)
