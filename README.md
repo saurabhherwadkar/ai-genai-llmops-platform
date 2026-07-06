@@ -2,7 +2,7 @@
 
 Production-grade LLMOps lifecycle management platform with AI Gateway, Prompt Registry, LLM-as-Judge evaluation, and token auditing.
 
-## Key Learning Objectives
+## Objectives
 
 - Designing a multi-provider AI Gateway with automatic failover and provider abstraction for resilient LLM serving
 - Implementing rate limiting and request throttling strategies to protect production LLM endpoints from abuse
